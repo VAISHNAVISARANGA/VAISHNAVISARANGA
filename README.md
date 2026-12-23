@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:6D28D9&height=200&section=header&text=Vaishnavi&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20AI%20%7C%20Cloud&descSize=18&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:6D28D9&height=200&section=header&text=VAISHNAVI&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20AI%20%7C%20Cloud&descSize=18&descAlignY=55"/>
 
 <a href="https://github.com/VAISHNAVISARANGA/VAISHNAVISARANGA">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Software+Engineer;AI+%26+LLM+Systems+Developer;Backend+%26+Cloud+Engineering;Building+Agentic+Systems" alt="Typing SVG"/>
