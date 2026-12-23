@@ -18,7 +18,7 @@
 ## About Me
 
 - Final-year B.Tech student at IIT Jodhpur
-- Pursuing a minor in Artificial Intelligence
+- Pursuing a Specialization in Artificial Intelligence
 - Software development experience in backend APIs, integrations and cloud deployment
 - Building AI agents, LLM infrastructure and intelligent applications
 - Interested in scalable systems, applied ML and AI product engineering
@@ -58,73 +58,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
 
-## Featured Projects
-
-### Multi-Agent Cloud Incident Responder
-`Python` `LangGraph` `FastAPI` `AWS` `PostgreSQL` `Docker`
-
-An agentic platform for cloud incident triage,
-root-cause analysis and human-approved remediation.
-
-- Stateful multi-agent orchestration.
-- Tool-based cloud diagnostics and incident analysis.
-- Persistent incident history and execution tracking.
-- Containerized API and cloud deployment.
-
-[View Repository](https://github.com/YOUR_USERNAME/multi-agent-cloud-incident-responder)
-
-### ContextForge
-`Python` `RAG` `Embeddings` `Vector Search`
-
-A context engineering platform for building
-retrieval-augmented LLM applications.
-
-- Document ingestion and semantic retrieval.
-- Context selection and prompt construction.
-- Retrieval quality and context optimization.
-
-[View Repository](https://github.com/YOUR_USERNAME/contextforge)
-
-### LLM Router
-`Python` `FastAPI` `LLMs` `Model Routing`
-
-An intelligent gateway for routing requests
-across multiple language models.
-
-- Model selection based on request requirements.
-- Cost and latency-aware routing.
-- Unified inference interface.
-
-[View Repository](https://github.com/YOUR_USERNAME/llm-router)
-
----
-
-## Experience
-
-### Software Development Intern
-
-- Developed REST APIs using Node.js and Express.js.
-- Integrated third-party logistics APIs.
-- Implemented authentication and centralized error handling.
-- Worked with Dockerized services and AWS infrastructure.
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
